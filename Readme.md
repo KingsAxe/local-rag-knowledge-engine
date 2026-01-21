@@ -122,18 +122,31 @@ The Vault stores enough context (metadata plus previews) to display a library ev
 Repository Structure
 sovereign-research-engine/
 ├── app/                        # Python Engine (FastAPI + RAG)
+
 │   ├── core/                   # Ingest, model management, rag chain
+
 │   ├── database/               # PGVector + schema + notebook CRUD
+
 │   └── api.py                  # FastAPI endpoints
+
 ├── ui/                         # Streamlit Workbench UI (calls FastAPI)
+
 │   ├── streamlit_app.py
+
 │   ├── ui_utils.py
+
 │   └── pages/
+
 ├── data/                       # Raw evidence (dev only; desktop uses user dir)
+
 ├── models/                     # GGUF + embedding models
+
 ├── scripts/                    # DB reset, utilities
+
 ├── .env
+
 ├── requirements.txt
+
 └── README.md
 
 **Installation and Setup**
