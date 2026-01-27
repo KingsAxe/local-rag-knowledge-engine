@@ -90,21 +90,21 @@ Provides Workbench, Ingest, Notebook, Settings, and Library pages
 Epistemic Audit Layer
 The engine outputs structured objects, not raw strings. Each response contains:
 
-Answer
+**Answer**
 
-Belief Report
+- Belief Report
 
-epistemic score (0.0–1.0)
+- epistemic score (0.0–1.0)
 
-evidence quality
+- evidence quality
 
-hallucination risk
+- hallucination risk
 
-reasoning trace (audit narrative)
+- reasoning trace (audit narrative)
 
-Citations with source and page references
+- Citations with source and page references
 
-Hybrid Retrieval Modes
+- Hybrid Retrieval Modes
 
 Precision Mode: Vector and BM25 weighted ensemble (best for exact technical retrieval)
 
@@ -173,19 +173,19 @@ CHUNK_SIZE=1000
 CHUNK_OVERLAP=100
 
 
-Initialize Database
-Run the schema:
+**Initialize Database**
+**Run the schema:**
 
 psql -d yourdb -f app/database/schema.sql
 
-Run (Development)
+**Run (Development)**
 
-Start FastAPI Engine
+**Start FastAPI Engine**
 
 uvicorn app.api:app --host 127.0.0.1 --port 8000 --reload
 
 
-Start Streamlit Workbench UI
+**Start Streamlit Workbench UI**
 
 streamlit run ui/streamlit_app.py
 
